@@ -1,4 +1,3 @@
-# Expense Manager - v2 🔥
 Introducing expense-manger v2! Read on to find out details about what/why and how.
 
 ## Why
